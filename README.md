@@ -6,12 +6,12 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=6C63FF&center=true&vCenter=true&width=640&lines=GenAI+%26+Agentic+AI+Engineer;I+build+AI+agents+that+actually+get+work+done;RAG+%C2%B7+Multi-agent+systems+%C2%B7+LLM+apps;Python+%C2%B7+LangGraph+%C2%B7+FastAPI+%C2%B7+AWS" alt="Typing intro"/>
 
-<p>
+<!-- <p>
   <img src="https://img.shields.io/badge/2+_years-building_GenAI_systems-6C63FF?style=flat-square" alt="2+ years"/>
   <img src="https://img.shields.io/badge/multi--agent-systems_in_production-2EAD33?style=flat-square" alt="Multi-agent systems"/>
   <img src="https://img.shields.io/badge/2-research_papers-F7931E?style=flat-square" alt="2 papers"/>
   <img src="https://img.shields.io/badge/3-AI_%26_cloud_certifications-0A66C2?style=flat-square" alt="3 certifications"/>
-</p>
+</p> -->
 
 </div>
 
