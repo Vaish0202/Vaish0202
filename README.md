@@ -67,7 +67,7 @@ flowchart LR
 | Project | What it does | Built with |
 |---|---|---|
 | 🧪 **[QA Assistant](https://github.com/Vaish0202/qa-assistant)** · [live](https://qa-assistant-five.vercel.app) | 5 AI agents + ML that find out *why* a software test failed, explain it, and draft a ticket for a human to approve | LangGraph · XGBoost · FastAPI · React · AWS Lambda |
-| 🎫 **[Support Ticket Triage Assistant](https://github.com/Vaish0202/support-ticket-triage-assistant)** | Reads support tickets and sorts them with RAG, so the right team sees them first | LangChain · RAG · Streamlit |
+| 🐝 **[BEE: Consent-Based Banking Platform](https://github.com/Vaish0202/beesite)** | A microservices banking platform that links accounts across 3 mock banks (SBI, HDFC, ICICI) only with user consent, with an ML service that scores transactions for fraud | Spring Boot · API Gateway · JWT · FastAPI · ML · React |
 | 🌐 **[Portfolio](https://vaishportfolio.netlify.app)** | Where all my work lives | JavaScript |
 
 <!-- SCREENSHOT: after uploading qa-assistant.png, delete this line and the last line of this block -->
