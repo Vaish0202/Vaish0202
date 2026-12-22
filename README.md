@@ -1,8 +1,17 @@
 <div align="center">
 
-<h1>Hey there, I'm Vaishnavi 👋</h1>
+<img src="banner.png" width="100%" alt="Vaishnavi Likhe, GenAI and Agentic AI Engineer"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=6C63FF&center=true&vCenter=true&width=620&lines=I+build+AI+agents+that+test+software;Turning+red+builds+into+answers+%F0%9F%94%B4%E2%9E%9C%F0%9F%9F%A2;Python+%C2%B7+LangGraph+%C2%B7+RAG;Always+asking+%22but+WHY+did+it+fail%3F%22" alt="Typing intro"/>
+<h2>Hey there, I'm Vaishnavi 👋</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=6C63FF&center=true&vCenter=true&width=640&lines=GenAI+%26+Agentic+AI+Engineer;I+build+AI+agents+that+actually+get+work+done;RAG+%C2%B7+Multi-agent+systems+%C2%B7+LLM+apps;Python+%C2%B7+LangGraph+%C2%B7+FastAPI+%C2%B7+AWS" alt="Typing intro"/>
+
+<p>
+  <img src="https://img.shields.io/badge/2+_years-building_GenAI_systems-6C63FF?style=flat-square" alt="2+ years"/>
+  <img src="https://img.shields.io/badge/multi--agent-systems_in_production-2EAD33?style=flat-square" alt="Multi-agent systems"/>
+  <img src="https://img.shields.io/badge/2-research_papers-F7931E?style=flat-square" alt="2 papers"/>
+  <img src="https://img.shields.io/badge/3-AI_%26_cloud_certifications-0A66C2?style=flat-square" alt="3 certifications"/>
+</p>
 
 </div>
 
@@ -10,68 +19,65 @@
 
 ### 🌸 A little about me
 
-I'm a software engineer from Pune, and I live at a fun crossroads: **AI engineering** and **software quality**.
+I'm a software engineer from Pune who loves building with **Generative AI**. I design **AI agents** that can plan, use tools and work together, **RAG systems** that let LLMs answer from real data instead of guessing, and the **full-stack apps** that put all of it in front of people.
 
-Every developer knows the feeling: the build turns red, a test fails, and someone has to dig through logs to find out what went wrong. I build **AI agents** that do that digging. They read the failure, figure out whether it's a real bug or just a broken test, explain the root cause in plain words, and only then ask a human before anything gets filed.
-
-I care a lot about making AI **reliable**, not just impressive: agents that show their reasoning, get checked, and keep a human in the loop.
+What excites me most is the gap between an AI demo and an AI system people can trust. So I spend as much time on the "boring" parts as the shiny ones: evaluation, guardrails, cost tracking, and keeping a human in the loop when it matters.
 
 ---
 
-### 🧪 About me, written like a test
+### 🧬 Me, in Python
 
 ```python
-# test_vaishnavi.py
+class Vaishnavi:
+    role       = "GenAI & Agentic AI Engineer"
+    home       = "Pune, India 🇮🇳"
+    language   = "Python 🐍"
 
-def test_who_i_am():
-    assert me.role == "Software Engineer who builds AI agents"
-    assert me.home == "Pune, India 🇮🇳"
-    assert me.favorite_language == "Python 🐍"
+    builds     = ["AI agents", "multi-agent workflows", "RAG pipelines",
+                  "LLM-powered web apps", "MCP tools"]
+    stack      = ["LangGraph", "LangChain", "FastAPI", "React",
+                  "PostgreSQL + pgvector", "AWS"]
+    cares_about = ["reliable AI", "evaluation", "human-in-the-loop", "clean APIs"]
 
-def test_what_i_build():
-    assert "multi-agent systems" in me.builds
-    assert "RAG pipelines" in me.builds
-    assert "tools that explain why tests fail" in me.builds
+    def currently(self):
+        return ["building agents", "solving LeetCode daily",
+                "starting my open source journey"]
 
-def test_how_i_work():
-    assert me.keeps_human_in_the_loop is True
-    assert me.asks("but WHY did it fail?") is True
-```
-
-```text
-============================ test session starts ============================
-test_vaishnavi.py::test_who_i_am        PASSED  ✅
-test_vaishnavi.py::test_what_i_build    PASSED  ✅
-test_vaishnavi.py::test_how_i_work      PASSED  ✅
-test_vaishnavi.py::test_open_source     XFAIL   🌱 (first PR in progress!)
-====================== 3 passed, 1 xfailed in 0.42s ========================
+    def motto(self):
+        return "Make it work, make it reliable, then make it smart."
 ```
 
 ---
 
-### 🔭 What I'm building right now
-
-**[QA Assistant](https://github.com/Vaish0202/qa-assistant)** · [try it live](https://qa-assistant-five.vercel.app)
-
-> *"A test failed. Is it the product, or the test?"*
+### 🧠 How I build AI systems
 
 ```mermaid
 flowchart LR
-    A[🔴 Failed test] --> B[🤖 AI agents read the logs]
-    B --> C{Real bug or<br/>broken test?}
-    C --> D[💡 Root cause<br/>explained]
-    D --> E[🙋 Human approves]
-    E --> F[🎫 Jira ticket filed]
+    A[💡 Problem] --> B[📚 Data + RAG]
+    B --> C[🤖 Agents plan<br/>& use tools]
+    C --> D[📏 Evaluate<br/>& guardrails]
+    D --> E[🙋 Human check]
+    E --> F[🚀 Ship it]
 ```
+
+---
+
+### 🔭 Things I've built
+
+| Project | What it does | Built with |
+|---|---|---|
+| 🧪 **[QA Assistant](https://github.com/Vaish0202/qa-assistant)** · [live](https://qa-assistant-five.vercel.app) | 5 AI agents + ML that find out *why* a software test failed, explain it, and draft a ticket for a human to approve | LangGraph · XGBoost · FastAPI · React · AWS Lambda |
+| 🎫 **[Support Ticket Triage Assistant](https://github.com/Vaish0202/support-ticket-triage-assistant)** | Reads support tickets and sorts them with RAG, so the right team sees them first | LangChain · RAG · Streamlit |
+| 🌐 **[Portfolio](https://vaishportfolio.netlify.app)** | Where all my work lives | JavaScript |
 
 ---
 
 ### 🌱 What I'm up to these days
 
+- 🤖 Exploring **agent design patterns**, **MCP** and **LLM evaluation**
 - 🧩 Solving **LeetCode** in Python, one problem a day
 - 🤝 Taking my first steps into **open source**
-- 📚 Going deeper into **agent design, RAG and LLM evaluation**
-- 💬 Always happy to chat about **AI agents, RAG and test automation**
+- 💬 Always happy to chat about **AI agents, RAG and building with LLMs**
 
 ---
 
@@ -80,11 +86,13 @@ flowchart LR
 <br/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,fastapi,react,postgres,aws,docker,githubactions,vercel,selenium,git,vscode&perline=11" alt="Tech icons"/>
+  <img src="https://skillicons.dev/icons?i=py,fastapi,react,postgres,aws,docker,githubactions,vercel,git,vscode&perline=10" alt="Tech icons"/>
 </p>
 
-**🤖 AI & Agents:** LangGraph · LangChain · RAG · pgvector · ChromaDB · LangSmith · MCP · Groq · Hugging Face<br/>
-**🧪 Testing:** Playwright · Selenium · Cypress · pytest · REST Assured
+**🤖 GenAI & Agents:** LangGraph · LangChain · OpenAI · Groq · Hugging Face · LangSmith · MCP · n8n<br/>
+**📚 RAG & Data:** pgvector · ChromaDB · PostgreSQL · XGBoost<br/>
+**☁️ Cloud:** AWS Lambda · DynamoDB · CloudWatch · Docker · GitHub Actions<br/>
+**🧪 Testing:** pytest · Playwright · Selenium
 
 </details>
 
@@ -103,5 +111,5 @@ flowchart LR
 ---
 
 <div align="center">
-<i>"Every failing test is just a question waiting for a good answer."</i> 💜
-</div>
+<i>"Make it work, make it reliable, then make it smart."</i> 💜
+</div><img width="2560" height="640" alt="banner" src="https://github.com/user-attachments/assets/e853f98a-09e4-4f70-8dad-736bc803b154" />
